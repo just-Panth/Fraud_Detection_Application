@@ -1,0 +1,5 @@
+{
+  "builds": [
+    { "src": "vercel_frontend/**/*", "use": "@vercel/static" }
+  ]
+}
