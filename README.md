@@ -8,4 +8,3 @@ Languages used:
 -HTML
 -CSS
 -JAVA_SCRIPT
--
